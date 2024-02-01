@@ -1,0 +1,1 @@
+El programa de las citas medicas es dar las ID de los Doctores y los Pacientes en que se dan por tomar sus ID en parte de que puedan hacer la cita para ver el caso de la consulta y que  se tiene también dar su motivo, su hora y fecha para crear la cita en que pueda cumplir con diferentes métodos en que se puedan conservarse los diferentes medios necesarios en Java (R). 
